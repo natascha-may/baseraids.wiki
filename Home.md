@@ -44,3 +44,6 @@ A loot chest with different and randomly selected items that get better with a h
 This reward is currently not balanced and was decided arbitrarily.
 After losing a raid, the raid level will be reset to 1.
 There are five raid levels of increasing difficulty and reward.
+
+There are currently three types of monsters included: zombies, skeletons and spiders.
+Currently, they drop no loot and are not counted towards achievements.
