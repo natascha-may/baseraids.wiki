@@ -2,7 +2,7 @@ Baseraids is a mod for the Minecraft Java Edition that adds monster raids on you
 
 The mod is currently developed for Minecraft Version 1.16.4 and uses Forge Version 1.16.4-35.1.4. It is planned to be updated to later versions as soon as a certain progression threshold is met.
 
-### **Warning:** This mod is in early development. Please backup your save files before using it and don't expect it to work without bugs.
+**WARNING: This mod is in early development. Please backup your save files before using it and don't expect it to work without bugs.**
 
 # Vision of the mod
 The following text describes the idea of what the mod should be in the future.
