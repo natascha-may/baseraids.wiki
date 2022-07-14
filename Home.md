@@ -30,7 +30,7 @@ The mod also removes monster spawning at night, but not in caves. This effect ca
 # Current state of the project
 The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world.
 
-Currently, a raid occurs by default every 24000 game ticks (= one minecraft day = 20min real time), but only at night. This interval can be changed in the config file using the variable "timeBetweenRaids". There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
+Currently, a raid occurs by default every 72000 game ticks (= one minecraft day = 20min real time), but only at night. This interval can be changed in the config file using the variable "timeBetweenRaids". There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
 
 When a raid starts, depending on the level of the raid, a certain number of different monsters are spawned. This number is currently not balanced and was decided arbitrarily.
 The monsters are spawned randomly at a certain distance from the nexus and immediately start making their way towards the nexus. On their way, they might destroy blocks, especially if they keep them from getting to the nexus.
@@ -46,4 +46,3 @@ After losing a raid, the raid level will be reset to 1.
 There are five raid levels of increasing difficulty and reward.
 
 There are currently three types of monsters included: zombies, skeletons and spiders.
-Currently, they drop no loot and are not counted towards achievements.
