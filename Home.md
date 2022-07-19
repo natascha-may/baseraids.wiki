@@ -33,7 +33,7 @@ _Last updated: 2022/07/19 - This information might be out of date._
 The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world.
 
 A raid occurs by default every 72000 game ticks (= three minecraft days = 60min real time), but only at night. This interval can be changed in the config file using the variable "timeBetweenRaids". There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
-You can check the remaining time at any moment using a [command](commands).
+You can check the remaining time at any moment using a [command](#commands).
 
 When a raid starts, depending on the level of the raid, a certain number of different monsters are spawned. This number might still change after further balancing.
 The monsters are spawned randomly at a distance of 50 blocks from the nexus and immediately start making their way towards the nexus. On their way, they might destroy blocks, especially if they keep them from getting to the nexus.
