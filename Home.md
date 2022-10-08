@@ -28,9 +28,9 @@ After you have defended the highest raid level, you will be able to avoid raids.
 The mod also removes monster spawning at night, but not in caves. This effect can be deactivated.
 
 # Current state of the project
-_Last updated: 2022/07/19 - This information might be out of date._
+_Last updated: 2022/10/08 - This information might be out of date._
 
-The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world.
+The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world. Once the nexus is placed, it gives a buff to players in a range of 30 blocks (much like a beacon) that changes based on the current raid level.
 
 A raid occurs by default every 72000 game ticks (= three minecraft days = 60min real time), but only at night. This interval can be changed in the config file using the variable "timeBetweenRaids". There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
 You can check the remaining time at any moment using a [command](#commands).
@@ -45,6 +45,7 @@ You win a raid, if you can kill all attackers or the nexus survives for 3600 tic
 After winning a raid, the raid level will be increased for the next raid and you earn a reward:
 A loot chest with different and randomly selected items that get better with a higher raid level.
 This reward might still change after further balancing.
+All players in the world get a short regeneration buff.
 After losing a raid, the raid level will be reset to 1.
 There are seven raid levels of increasing difficulty and reward.
 
