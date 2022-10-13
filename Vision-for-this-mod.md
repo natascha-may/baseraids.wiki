@@ -6,7 +6,7 @@ Every third night (or differently balanced time interval that is also configurab
 
 When a raid starts, depending on the level of the raid, a certain number of different monsters are spawned. The levels might be themed, for example there could be a level called "arachnophobia" that only spawns spiders and cave spiders.
 The monsters are spawned randomly at a certain distance from the nexus and immediately start making their way towards the nexus. On their way, they might destroy blocks, especially if they keep them from getting to the nexus.
-Some monters might get extra items and functions like a water bucket that they can use on lava in order to pass it or a block to build their way towards the nexus.
+There will hopefully be lava-resistant monsters and flying monsters to counter simple defense like lava or putting the nexus high in the air.
 Once a monster reaches the nexus, it attacks and slowly destroys it.
 
 You lose a raid, if the nexus is destroyed.
