@@ -1,4 +1,3 @@
-# Vision for this mod
 The following text describes the idea of what the mod should be in the future and **NOT the current state of the mod.**
 
 The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world.
