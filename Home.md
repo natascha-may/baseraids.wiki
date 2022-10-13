@@ -19,7 +19,7 @@ By default there have to be at least 72000 game ticks (= three minecraft days = 
 This interval can be changed in the config file using the variable "timeBetweenRaids".
 If this time has passed, as soon as the next night starts a raid will be triggered (assuming that the nexus was placed).
 
-There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
+There are messages alerting you of the coming raid beforehand, so you can be prepared.
 You can also check the remaining time at any moment using a [command](Commands).
 
 ## Procedure of raids
