@@ -5,25 +5,47 @@ The mod is currently developed for Minecraft Version 1.16.4 and uses Forge Versi
 **WARNING: This mod is in early development. Please backup your save files before using it and don't expect it to work without bugs.**
 
 # Current state of the project
-_Last updated: 2022/10/08 - This information might be out of date._
+_Last updated: 2022/10/13 - This information might be out of date._
 
-The mod adds a nexus block that will be the heart of your base and the attacks target. A significant debuff forces you to place a nexus block in the world. Once the nexus is placed, it gives a buff to players in a range of 30 blocks (much like a beacon) that changes based on the current raid level.
+## The Nexus Block
+The mod adds a nexus block that will be the heart of your base and the attacks target.
+A slowness debuff forces you to place a nexus block in the world.
+A placed nexus gives buffs to players in a range of 30 blocks (much like a beacon) that improve with increasing raid level.
 
-A raid occurs by default every 72000 game ticks (= three minecraft days = 60min real time), but only at night. This interval can be changed in the config file using the variable "timeBetweenRaids". There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
-You can check the remaining time at any moment using a [command](Commands).
+## When do raids take place?
 
-When a raid starts, depending on the level of the raid, a certain number of different monsters are spawned. This number might still change after further balancing.
-The monsters are spawned randomly at a distance of 50 blocks from the nexus and immediately start making their way towards the nexus. On their way, they might destroy blocks, especially if they keep them from getting to the nexus.
-Once a monster reaches the nexus, it attacks and slowly destroys it. The time it takes to destroy blocks might still change after further balancing and can be changed in the config file using the option "monsterBlockBreakingTimeMultiplier".
+A raid can only start at night.
+By default there have to be at least 72000 game ticks (= three minecraft days = 60min real time) between two raids.
+This interval can be changed in the config file using the variable "timeBetweenRaids".
+If this time has passed, as soon as the next night starts a raid will be triggered (assuming that the nexus was placed).
 
-You lose a raid, if the nexus is destroyed.
-You win a raid, if you can kill all attackers or the nexus survives for 3600 ticks (= 3min real time). This time is also configurable in the config file using the variable "maxRaidDuration".
+There are chat messages alerting you of the coming raid beforehand, so you can be prepared.
+You can also check the remaining time at any moment using a [command](Commands).
+
+## Procedure of raids
+
+When a raid starts, depending on the level of the raid, a certain number of different monsters are spawned.
+This number might still change after further balancing and the addition of more levels and monsters.
+Exact numbers will follow after the first major release.
+There are currently three types of monsters included: zombies, skeletons and spiders.
+
+The monsters are spawned randomly at a distance of 40 to 60 blocks from the nexus and immediately start making their way towards the nexus. On their way, they might destroy blocks, especially if they keep them from getting to the nexus.
+Once a monster reaches the nexus, it attacks and slowly destroys it.
+
+The time it takes the monsters to destroy blocks depends on the material of the block.
+Multiple monsters breaking the same block will destroy it faster (damage stacks).
+With the option in the config file "monsterBlockBreakingTimeMultiplier", the time to break blocks can be adjusted to your liking.
+
+When the nexus is destroyed you lose the raid.
+You win the raid, if you can kill all attackers or the nexus survives for 3600 ticks (= 3min real time). This time is also configurable in the config file using the variable "maxRaidDuration".
+
+## Raid levels
+_Last updated: 2022/10/13 - This information might be out of date._
+
+There are 7 raid levels with increasing number of spawned monsters and reward.
 
 After winning a raid, the raid level will be increased for the next raid and you earn a reward:
 A loot chest with different and randomly selected items that get better with a higher raid level.
-This reward might still change after further balancing.
 All players in the world get a short regeneration buff.
-After losing a raid, the raid level will be reset to 1.
-There are seven raid levels of increasing difficulty and reward.
 
-There are currently three types of monsters included: zombies, skeletons and spiders.
+After losing a raid, the raid level will be reset to 1.
