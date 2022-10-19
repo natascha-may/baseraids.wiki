@@ -12,6 +12,8 @@ The mod adds a nexus block that will be the heart of your base and the attacks t
 A slowness debuff forces you to place a nexus block in the world.
 A placed nexus gives buffs to players in a range of 30 blocks (much like a beacon) that improve with increasing raid level.
 
+![Image of the nexus block](wiki/res/img/nexus.png)
+
 ## When do raids take place?
 
 A raid can only start at night.
