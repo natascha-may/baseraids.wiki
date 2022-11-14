@@ -13,3 +13,5 @@ _Last updated: 2022/07/19 - This information might be out of date._
 * getTimeUntilRaid: sends you a message with the remaining time until the next raid starts
 * getLevel: sends you a message with the level of the next raid
 * giveNexus: allows you to give the nexus to a target player
+
+![Screenshot of entering a command](wiki/res/img/commands.png)

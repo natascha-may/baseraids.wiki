@@ -41,6 +41,11 @@ With the option in the config file "monsterBlockBreakingTimeMultiplier", the tim
 When the nexus is destroyed you lose the raid.
 You win the raid, if you can kill all attackers or the nexus survives for 3600 ticks (= 3min real time). This time is also configurable in the config file using the variable "maxRaidDuration".
 
+![An active raid](wiki/res/img/raid1.png)
+![An active raid](wiki/res/img/raid2.png)
+![An active raid](wiki/res/img/raid3.png)
+![An active raid](wiki/res/img/raid4.png)
+
 ## Raid levels
 _Last updated: 2022/10/13 - This information might be out of date._
 
