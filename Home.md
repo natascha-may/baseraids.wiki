@@ -4,6 +4,10 @@ The mod is currently developed for Minecraft Version 1.16.4 and uses Forge Versi
 
 **WARNING: This mod is in early development. Please backup your save files before using it and don't expect it to work without bugs.**
 
+# Trailer
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/udE-0x3o3iU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 # Current state of the project
 _Last updated: 2022/10/13 - This information might be out of date._
 
