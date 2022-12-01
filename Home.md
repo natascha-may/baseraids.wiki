@@ -6,7 +6,9 @@ The mod is currently developed for Minecraft Version 1.16.4 and uses Forge Versi
 
 # Trailer
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/udE-0x3o3iU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Watch the trailer on YouTube!
+
+[![Trailer on YouTube](http://img.youtube.com/vi/udE-0x3o3iU/0.jpg)](http://www.youtube.com/watch?v=udE-0x3o3iU "Baseraids Trailer")
 
 # Current state of the project
 _Last updated: 2022/10/13 - This information might be out of date._
