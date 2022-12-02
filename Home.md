@@ -11,7 +11,7 @@ Watch the trailer on YouTube!
 [![Trailer on YouTube](http://img.youtube.com/vi/udE-0x3o3iU/0.jpg)](http://www.youtube.com/watch?v=udE-0x3o3iU "Baseraids Trailer")
 
 # Current state of the project
-_Last updated: 2022/10/13 - This information might be out of date._
+_Last updated: 2022/12/02 - This information might be out of date._
 
 ## The Nexus Block
 The mod adds a nexus block that will be the heart of your base and the attacks target.
@@ -20,15 +20,20 @@ A placed nexus gives buffs to players in a range of 30 blocks (much like a beaco
 
 ![Image of the nexus block](wiki/res/img/nexus.png)
 
+There can only ever be exactly nexus in the world and the block does not freely drop like other blocks to ensure this.
+The mechanism to keep exactly one nexus are not perfect yet and could be buggy. Especially in creative mode, please only place one nexus for your everyone's sake :)
+
 ## When do raids take place?
 
 A raid can only start at night.
 By default there have to be at least 72000 game ticks (= three minecraft days = 60min real time) between two raids.
-This interval can be changed in the config file using the variable "timeBetweenRaids".
+This interval can be changed in the [config](Config Options) file using the variable "timeBetweenRaids".
 If this time has passed, as soon as the next night starts a raid will be triggered (assuming that the nexus was placed).
 
 There are messages alerting you of the coming raid beforehand, so you can be prepared.
 You can also check the remaining time at any moment using a [command](Commands).
+
+You cannot sleep if the next raid is less than one day away.
 
 ## Procedure of raids
 
