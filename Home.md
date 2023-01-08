@@ -37,13 +37,13 @@ The mechanism to keep exactly one nexus is not perfect yet and could be buggy. E
 ## When do raids take place?
 
 By default there have to be at least 72000 game ticks (= three minecraft days = 60min real time) between two raids.
-This interval can be changed in the [config](Config Options) file using the variable "timeBetweenRaids".
+This interval can be changed in the [[Config Options|Config-Options]] file using the variable "timeBetweenRaids".
 As soon as this time has passed (and the nexus is placed), a raid will be triggered. 
 
 There are messages alerting you of the coming raid beforehand, so you can be prepared.
-You can also check the remaining time at any moment using a [command](Commands).
+You can also check the remaining time at any moment using a [[command|Commands]].
 
-If you set the [config](Config Option) "enableTimeReductionFromSleeping" to true (default is false), then sleeping will reduce the time until the next raid by the time that passed by sleeping.
+If you set the [[config option|Config-Options]] "enableTimeReductionFromSleeping" to true (default is false), then sleeping will reduce the time until the next raid by the time that passed by sleeping.
 Additionally, you cannot sleep if the next raid is in less than half a day.
 
 ## Procedure of raids
@@ -63,14 +63,14 @@ The time it takes the monsters to destroy blocks depends on the material of the 
 Multiple monsters breaking the same block will destroy it faster (the damage stacks).
 With the option in the config file "monsterBlockBreakingTimeMultiplier", the time to break blocks can be adjusted to your liking.
 
-If you don't like that monsters are destroying your blocks, you can use the [config](Config Option) "restoreDestroyedBlocks". If this option is set to true, all blocks that were destroyed during the raid will be restored afterwards. Alternatively, you can use the [command](command) "restoreDestroyedBlocks" to manually restore destroyed blocks once.
+If you don't like that monsters are destroying your blocks, you can use the [[config option|Config-Options]] "restoreDestroyedBlocks". If this option is set to true, all blocks that were destroyed during the raid will be restored afterwards. Alternatively, you can use the [[command|Commands]] "restoreDestroyedBlocks" to manually restore destroyed blocks once.
 
 ### End of a raid
 
 The raid ends when
 * the nexus is destroyed -> loss
 * all attacking monsters are dead -> win
-* the nexus survives the maximum raid duration ([config](Config Option) "maxRaidDuration", default 3600 ticks = 3min) -> win
+* the nexus survives the maximum raid duration [[config option|Config-Options]] "maxRaidDuration", default 3600 ticks = 3min) -> win
 
 When a raid ends, all remaining attacking monsters are despawned. The daytime is reset to the daytime from before the raid.
 When the raid was won, a loot chest is placed on top of the nexus block (future changes planned) containing some reward for winning.
