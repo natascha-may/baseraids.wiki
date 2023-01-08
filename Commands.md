@@ -58,5 +58,6 @@ The _giveNexus_ command lets you give a nexus block to a player.<br />
 The _restoreDestroyedBlocks_ command lets you restore all blocks that were destroyed by the last raid.<br />
 "/baseraids restoreDestroyedBlocks"
 
+## Example screenshot
 The following screenshot is deprecated.
 ![Screenshot of entering a command](res/img/commands.png)
