@@ -70,7 +70,7 @@ If you don't like that monsters are destroying your blocks, you can use the [[co
 The raid ends when
 * the nexus is destroyed -> loss
 * all attacking monsters are dead -> win
-* the nexus survives the maximum raid duration [[config option|Config-Options]] "maxRaidDuration", default 3600 ticks = 3min) -> win
+* the nexus survives the maximum raid duration ([[config option|Config-Options]] "maxRaidDuration", default 3600 ticks = 3min) -> win
 
 When a raid ends, all remaining attacking monsters are despawned. The daytime is reset to the daytime from before the raid.
 When the raid was won, a loot chest is placed on top of the nexus block (future changes planned) containing some reward for winning.
